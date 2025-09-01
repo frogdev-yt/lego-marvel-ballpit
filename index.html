@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <script src="testing.js"></script>
+        <style>
+            body {
+                margin: 0;
+                overflow-x: hidden;
+                font-family: 'Courier New', monospace;
+                color: #0D1B2A;
+            }
+            div.middlepagething {
+                position: relative;
+                display: grid;
+
+                width: 60%;
+                margin-bottom: 3px;
+                margin-left: auto;
+                margin-right: auto;
+                padding: 0px 0px 0px 0px;
+
+                border-width: 5px;
+                border-color: #1B263B;
+                border-style: ridge;
+
+                background: repeating-linear-gradient(45deg,#e66465,
+  #e66465 20px,
+  #9198e5 20px,
+  #9198e5 25px);
+
+                text-align: center;
+            }
+            .effectslider {
+                width: 30%;
+                margin: auto;
+                margin-bottom: 10px;
+            }
+            .timebutton {
+                width: fit-content;
+                margin: auto;
+                margin-top: 10px;
+                margin-bottom: 10px;    
+            }
+            #mycanvas {
+                background: no-repeat linear-gradient(0deg, #778DA9 0%, #0D1B2A 100%);
+            }
+        </style>
+        <link rel="icon" href="assets/images/tuff-icon.png">
+    </head>
+    <body>
+        <canvas id="mycanvas" width="1000" height="1000"></canvas>
+        <div class="middlepagething">
+            <!-- <h1>My Reverse Engineering Venture</h1>
+            <h3>making online multiplayer support for the lego game of my childhood</h3> -->
+            <audio id="player" loop>
+                <source src="assets/audio/hub_basetrack_qui.ogg" type="audio/ogg">
+            </audio>
+            <audio id="selectaudio">
+                <source src="assets/audio/menuselect.wav" type="audio/wav">
+            </audio>
+            <div>
+                num balls (needs canvas reset):
+                <div>
+                    <input type="text" id="ballsnum" class="effectslider" value="161">
+                    <button id="resetcanvas" class="timebutton">reinitialize canvas</button>
+                </div>
+            </div>
+            audio volume:
+            <div>
+                <input type="range" id="audioslider" class="effectslider" value="10">
+            </div>
+            timescale: 
+            <div>
+                <input type="range" id="timeslider" class="effectslider">
+                <button id="timeresetbutton" class="timebutton">reset to 1x speed</button>
+                <button id="superspeedbutton" class="timebutton">set to 5x speed</button>
+            </div>
+            dampening factor:
+            <div>
+                <input type="range" id="dampslider" value="99" class="effectslider">
+                <button id="resetdamp" class="timebutton">reset to 0.99</button>
+            </div>
+        </div>
+    </body>
+
+</html>
